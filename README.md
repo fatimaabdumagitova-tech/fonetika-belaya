@@ -5,3 +5,5 @@
 Белый фон и крупный шрифт — удобно показывать на доске, видно с задних парт.
 
 **Открыть:** https://fatimaabdumagitova-tech.github.io/fonetika-belaya/
+
+**Telegram-канал:** https://t.me/dlya_nachalnih_klassov
